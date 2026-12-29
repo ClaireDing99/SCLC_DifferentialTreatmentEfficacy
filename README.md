@@ -1,4 +1,4 @@
-# NSCLC_DifferentialTreatmentEfficacy
+# SCLC_DifferentialTreatmentEfficacy
 
 R-based survival analysis of IMpower133 RNA-seq data using Cox models to explore gene-by-treatment interactions and differential atezolizumab benefit in ES-SCLC.
 
